@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ibus-stt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-07-23 20:08+0200\n"
-"PO-Revision-Date: 2026-11-20 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:34+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus-"
 "speech-to-text-input-method/main/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: engine/main.py:177
 msgid "Executed by IBus"
@@ -176,7 +176,7 @@ msgstr "Pielāgotas saīsnes"
 
 #: engine/sttconfigdialog.py:258
 msgid "Open Formatting File"
-msgstr "Atvērt formatēšanas failu"
+msgstr "Atvērt formatēšanas datni"
 
 #: engine/sttconfigdialog.py:259 engine/sttmodelchooserdialog.py:123
 #: engine/sttshortcutdialog.ui:210
@@ -192,14 +192,14 @@ msgid ""
 "The file that defines automatic formatting for your locale does not have the "
 "proper format."
 msgstr ""
-"Failam, kas nosaka automātisko formatēšanu Jūsu lokālei, nav pareiza formāta."
+"Datnei, kas nosaka automātisko formatēšanu Jūsu lokālei, nav pareiza formāta."
 
 #: engine/sttconfigdialog.py:571
 msgid ""
 "A file that defines automatic formatting for your locale is missing. You can "
 "manually add one."
 msgstr ""
-"Trūkst faila, kas nosaka automātisko formatēšanu Jūsu lokālei. To var "
+"Trūkst datnes, kas nosaka automātisko formatēšanu Jūsu lokālei. To var "
 "pievienot manuāli."
 
 #: engine/sttconfigdialog.py:584
@@ -304,7 +304,7 @@ msgstr "Pievienot frāzi"
 
 #: engine/sttshortcutdialog.ui:245 engine/sttshortcutdialog.ui:264
 msgid "Apply Changes"
-msgstr "Pielietot izmaiņas"
+msgstr "Lietot izmaiņas"
 
 #: engine/sttshortcutdialog.ui:255
 msgid "Add Shortcurt"
@@ -396,7 +396,7 @@ msgstr ""
 
 #: data/org.freedesktop.ibus.engine.stt.gschema.xml.in:40
 msgid "Paths to formatting files"
-msgstr "Ceļi uz formatēšanas failiem"
+msgstr "Ceļi uz formatēšanas datnēm"
 
 #: data/org.freedesktop.ibus.engine.stt.gschema.xml.in:42
 msgid ""
@@ -404,6 +404,6 @@ msgid ""
 "file (used for automatic formatting of output). It is a custom path or "
 "nothing for defaut path."
 msgstr ""
-"JSON formāta virkne, ko lieto, lai piesaistītu lokālēm formatēšanas failu "
+"JSON formāta virkne, ko lieto, lai piesaistītu lokālēm formatēšanas datni "
 "(lieto izvades automātiskai formatēšanai). Tas ir pielāgots ceļš vai nekas, "
 "ja lieto noklusējuma ceļu."
